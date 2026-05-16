@@ -13,7 +13,7 @@ export const createProductSchema = Joi.object({
   itemNumber: Joi.string().required(),
   productType: Joi.string().valid("antique", "jewelry", "coin").required(),
   categoryId: Joi.string().hex().length(24).required(),
-  subcategoryId: Joi.string().hex().length(24).optional(),
+  subcategoryId: Joi.string().hex().length(24).optional().allow(""),
   price: Joi.number().min(0).required(),
   priceDisplay: Joi.string().optional(),
   images: Joi.array().items(imageSchema).min(1).required(),

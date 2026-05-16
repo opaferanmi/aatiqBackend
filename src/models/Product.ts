@@ -58,7 +58,7 @@ const ProductSchema = new Schema<IProduct>(
       },
     ],
     specifications: { type: Schema.Types.Mixed, default: {} },
-    price: { type: Number, required: true, min: 0 },
+    price: { type: Number, min: 0 },
     priceDisplay: { type: String },
     isAvailable: { type: Boolean, default: true },
     ageRangeId: { type: Schema.Types.ObjectId, ref: "AgeRange" },

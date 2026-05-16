@@ -10,7 +10,7 @@ export const startServer = async () => {
   configureCloudinary();
   await connectDatabase();
   await connectRedis();
-  await cacheService.flushAll();
+  // await cacheService.flushAll();
   app.listen(env.PORT, () => {
     logger.info(`Server running on port ${env.PORT} (${env.NODE_ENV})`);
   });
