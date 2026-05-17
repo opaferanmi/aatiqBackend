@@ -28,6 +28,7 @@ router.use("/enquiries", enquiriesRouter);
 router.use("/pages", pagesRouter);
 router.use("/seo", seoRouter);
 
+
 // Admin (protected)
 router.use("/admin/auth", adminAuthRouter);
 router.use("/admin/products", adminProductsRouter);
